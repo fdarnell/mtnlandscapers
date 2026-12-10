@@ -236,13 +236,26 @@ PAGES = [
     {
         'slug': 'outdoor-lighting-design', 'src': 'outdoor-lighting-design',
         'title': 'Beautiful Outdoor Lighting Design | Mountain Landscapers',
-        'desc': 'Outdoor and landscape lighting designed and installed for homes and cabins in Sevierville and Sevier County. Free estimates: (865) 280-4642.',
+        'desc': 'Landscape lighting designed and installed for homes and cabins in Sevierville, Seymour and Sevier County. Cast Lighting or your own. Free estimates.',
         'kind': 'service', 'service': 'Outdoor Lighting Design and Installation',
         'faqs': [
             ('What brand of outdoor lighting do you install?',
              'We offer Cast Lighting fixtures and install them ourselves.'),
             ('Can I supply my own lights?',
              'Yes. If you already have fixtures or would rather buy your own, we will install those instead.'),
+            ('How much does outdoor lighting cost?',
+             'It depends on how many fixtures you want, how far the wire has to run, and whether anything '
+             'has to be hard-wired into the house by an electrician. We price it after seeing the property, '
+             'and the estimate is free.'),
+            ('Can lighting go in at the same time as a patio, wall or fire pit?',
+             'Yes, and that&rsquo;s the easiest time to do it. We build the hardscape ourselves, so the wire '
+             'can be run before the stone or concrete goes down instead of cutting into it later.'),
+            ('Do you install landscape lighting in Seymour?',
+             'Yes. We install lighting in Seymour, Sevierville, Pigeon Forge, Gatlinburg, Wears Valley, Kodak, '
+             'Boyds Creek and Pittman Center, and up into Knoxville.'),
+            ('Is outdoor lighting work under warranty?',
+             'Yes. All of our work includes a 30-day warranty, except living things such as plants and sod. '
+             'Longer warranties are optional, so you only pay for one if you want it.'),
         ],
     },
     {
