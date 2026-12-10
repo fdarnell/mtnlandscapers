@@ -33,6 +33,7 @@ hold until the owner decides whether mowing work is wanted.
 | Retaining walls in Gatlinburg (new town + service page; the general wall page showed 9th there) | /retaining-walls-gatlinburg | November 2026 | Live (pending merge) |
 | Fire pits refresh — restore the depth cut in the rebuild, add an FAQ; "fire pit builder" sits at pos 78 | /fire-pits | November 2026 | Planned |
 | Retaining wall cost guide (new article; needs the owner's price ranges first) | /retaining-wall-cost-sevierville | December 2026 | Planned |
+| Outdoor lighting page refresh — real lighting jobs, a cabin and rental section, more FAQ answers, and leftover wording from an old template removed; "sevierville landscape lighting" and "landscape lighting installation seymour" sit around 15th | /outdoor-lighting-design | December 2026 | In review (PR) |
 | Landscaping in Kodak (new city page) | /kodak | January 2027 | Planned |
 | Landscaping in Wears Valley (new city page) | /wears-valley | February 2027 | Planned |
 | Retaining walls in Pigeon Forge (new town + service page, following the Gatlinburg one) | /retaining-walls-pigeon-forge | March 2027 | Planned |
